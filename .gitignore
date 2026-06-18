@@ -1,0 +1,30 @@
+.DS_Store
+
+__pycache__/
+
+
+# Datasets
+*.csv
+
+# Logs
+*.log
+
+# ML models
+*.safetensors
+*.pkl
+
+# Environment files
+.env
+backend/.env
+
+# Test files
+test_analyze.py
+
+# Virtual environment
+.venv/
+
+# Editor
+.vscode/
+
+# Logs
+logs/
